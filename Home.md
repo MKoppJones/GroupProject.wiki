@@ -1,2 +1,2 @@
 Welcome to the GroupProject wiki!
-Uses the links on the side to navigate.
+Use the links on the side to navigate.
