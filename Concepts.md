@@ -1,2 +1,2 @@
 # **Current Main Concept**
-Sanctum like thing! Josh needs to fill this in.
+Lanes (maybe call them buses or wires or something) where files move down to the core. Some of the files are infected with malicious software and will cause damage to the core. Normal files give the player money to continue.
